@@ -1,0 +1,5 @@
+pandas
+numpy
+-e . # se instala mi proyecto en mode editable y disponibiliza el codigo creado para ser utilizado 
+
+
